@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T02:50:12.927Z",
+  "generated": "2026-11-28T17:01:50.498Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -11,15 +11,15 @@
   "total": 62,
   "span": {
     "first": "2026-11-07T10:46:54.718Z",
-    "days": 21
+    "days": 22
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-11-27T02:50:12.927Z",
-      "to": "2026-11-28T02:50:12.927Z",
+      "from": "2026-11-27T17:01:50.498Z",
+      "to": "2026-11-28T17:01:50.498Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -37,81 +37,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "t": "2026-11-27T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-27T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-11-27T18:00:00.000Z",
           "views": 0,
@@ -154,6 +79,81 @@
         },
         {
           "t": "2026-11-28T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-28T17:00:00.000Z",
           "views": 0,
           "visitors": 0
         }
@@ -312,16 +312,16 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-11-21T02:50:12.927Z",
-      "to": "2026-11-28T02:50:12.927Z",
+      "from": "2026-11-21T17:01:50.498Z",
+      "to": "2026-11-28T17:01:50.498Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 81,
-        "visitors": 75,
+        "views": 67,
+        "visitors": 61,
         "signups": 0,
-        "exercisesSeen": 42,
-        "days": 8,
+        "exercisesSeen": 37,
+        "days": 7,
         "medianExercisesPerVisit": 1,
         "medianSecs": 1,
         "another": 1,
@@ -331,11 +331,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "d": "2026-11-21",
-          "views": 14,
-          "visitors": 14
-        },
         {
           "d": "2026-11-22",
           "views": 3,
@@ -374,13 +369,6 @@
       ],
       "exercises": [
         {
-          "key": 14,
-          "n": 4,
-          "visitors": 4,
-          "home": 1,
-          "secs": 1
-        },
-        {
           "key": 1,
           "n": 3,
           "visitors": 3,
@@ -389,41 +377,6 @@
         },
         {
           "key": 2,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 5,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 7,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 10,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 12,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 18,
           "n": 3,
           "visitors": 3,
           "home": 0,
@@ -465,11 +418,25 @@
           "secs": 1
         },
         {
+          "key": 5,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": 2
+        },
+        {
           "key": 6,
           "n": 2,
           "visitors": 2,
           "home": 0,
           "secs": 2
+        },
+        {
+          "key": 7,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": 1
         },
         {
           "key": 8,
@@ -486,7 +453,21 @@
           "secs": 1
         },
         {
+          "key": 10,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": 2
+        },
+        {
           "key": 11,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 12,
           "n": 2,
           "visitors": 2,
           "home": 0,
@@ -498,6 +479,13 @@
           "visitors": 2,
           "home": 0,
           "secs": 2
+        },
+        {
+          "key": 14,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": 1
         },
         {
           "key": 15,
@@ -515,6 +503,13 @@
         },
         {
           "key": 17,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 18,
           "n": 2,
           "visitors": 2,
           "home": 0,
@@ -549,20 +544,6 @@
           "secs": 0
         },
         {
-          "key": 40,
-          "n": 2,
-          "visitors": 2,
-          "home": 1,
-          "secs": 10
-        },
-        {
-          "key": 57,
-          "n": 2,
-          "visitors": 2,
-          "home": 0,
-          "secs": 5
-        },
-        {
           "key": 27,
           "n": 1,
           "visitors": 1,
@@ -577,20 +558,6 @@
           "secs": 38
         },
         {
-          "key": 35,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
-          "key": 36,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
           "key": 38,
           "n": 1,
           "visitors": 1,
@@ -598,11 +565,11 @@
           "secs": null
         },
         {
-          "key": 41,
+          "key": 40,
           "n": 1,
           "visitors": 1,
-          "home": 0,
-          "secs": null
+          "home": 1,
+          "secs": 10
         },
         {
           "key": 42,
@@ -610,20 +577,6 @@
           "visitors": 1,
           "home": 0,
           "secs": 1
-        },
-        {
-          "key": 44,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
-          "key": 45,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
         },
         {
           "key": 47,
@@ -654,6 +607,13 @@
           "secs": 11
         },
         {
+          "key": 57,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": 5
+        },
+        {
           "key": 59,
           "n": 1,
           "visitors": 1,
@@ -671,7 +631,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 74
+          "n": 60
         },
         {
           "key": "2",
@@ -697,31 +657,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 7
-        },
-        {
-          "key": "/14/",
-          "n": 3
-        },
-        {
-          "key": "/12/",
-          "n": 3
-        },
-        {
-          "key": "/10/",
-          "n": 3
-        },
-        {
-          "key": "/18/",
-          "n": 3
-        },
-        {
-          "key": "/7/",
-          "n": 3
-        },
-        {
-          "key": "/5/",
-          "n": 3
+          "n": 6
         },
         {
           "key": "/33/",
@@ -742,6 +678,30 @@
         {
           "key": "/4/",
           "n": 2
+        },
+        {
+          "key": "/5/",
+          "n": 2
+        },
+        {
+          "key": "/6/",
+          "n": 2
+        },
+        {
+          "key": "/7/",
+          "n": 2
+        },
+        {
+          "key": "/8/",
+          "n": 2
+        },
+        {
+          "key": "/9/",
+          "n": 2
+        },
+        {
+          "key": "/10/",
+          "n": 2
         }
       ],
       "moves": [
@@ -757,7 +717,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 74
+          "n": 60
         },
         {
           "key": "internal",
@@ -786,31 +746,11 @@
         },
         {
           "key": "US",
-          "n": 19
+          "n": 12
         },
         {
           "key": "BR",
-          "n": 3
-        },
-        {
-          "key": "CO",
           "n": 2
-        },
-        {
-          "key": "ES",
-          "n": 1
-        },
-        {
-          "key": "XK",
-          "n": 1
-        },
-        {
-          "key": "IE",
-          "n": 1
-        },
-        {
-          "key": "SV",
-          "n": 1
         },
         {
           "key": "GB",
@@ -825,58 +765,6 @@
         {
           "key": "Portland, Maine",
           "n": 7
-        },
-        {
-          "key": "Bogotá, Bogota D.C.",
-          "n": 2
-        },
-        {
-          "key": "Roanoke, Indiana",
-          "n": 1
-        },
-        {
-          "key": "Baños de Montemayor, Extremadura",
-          "n": 1
-        },
-        {
-          "key": "Roxboro, North Carolina",
-          "n": 1
-        },
-        {
-          "key": "Suva Reka, Komuna e Thërandës",
-          "n": 1
-        },
-        {
-          "key": "New York City, New York",
-          "n": 1
-        },
-        {
-          "key": "Pittsburgh, Pennsylvania",
-          "n": 1
-        },
-        {
-          "key": "Belém, Pará",
-          "n": 1
-        },
-        {
-          "key": "Dublin, Leinster",
-          "n": 1
-        },
-        {
-          "key": "Spartanburg, South Carolina",
-          "n": 1
-        },
-        {
-          "key": "Knoxville, Tennessee",
-          "n": 1
-        },
-        {
-          "key": "San Salvador, San Salvador Department",
-          "n": 1
-        },
-        {
-          "key": "Palm Bay, Florida",
-          "n": 1
         },
         {
           "key": "Goiânia, Goiás",
@@ -897,26 +785,34 @@
         {
           "key": "Homestead, Florida",
           "n": 1
+        },
+        {
+          "key": "Philadelphia, Pennsylvania",
+          "n": 1
+        },
+        {
+          "key": "Council Bluffs, Iowa",
+          "n": 1
+        },
+        {
+          "key": "Manchester, England",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 80
-        },
-        {
-          "key": "mobile",
-          "n": 1
+          "n": 67
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 72
+          "n": 59
         },
         {
           "key": "Safari",
-          "n": 8
+          "n": 7
         },
         {
           "key": "Other",
@@ -939,8 +835,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-10-29T02:50:12.927Z",
-      "to": "2026-11-28T02:50:12.927Z",
+      "from": "2026-10-29T17:01:50.498Z",
+      "to": "2026-11-28T17:01:50.498Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -1835,8 +1731,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-11-28T02:50:12.927Z",
-      "to": "2026-11-28T02:50:12.927Z",
+      "from": "2025-11-28T17:01:50.498Z",
+      "to": "2026-11-28T17:01:50.498Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2732,7 +2628,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-11-28T02:50:12.927Z",
+      "to": "2026-11-28T17:01:50.498Z",
       "available": true,
       "granularity": "day",
       "totals": {
