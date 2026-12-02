@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T09:27:37.673Z",
+  "generated": "2026-12-02T05:58:06.090Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -11,173 +11,37 @@
   "total": 62,
   "span": {
     "first": "2026-11-07T10:46:54.718Z",
-    "days": 24
+    "days": 25
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-11-30T09:27:37.673Z",
-      "to": "2026-12-01T09:27:37.673Z",
+      "from": "2026-12-01T05:58:06.090Z",
+      "to": "2026-12-02T05:58:06.090Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 2,
-        "visitors": 2,
+        "views": 0,
+        "visitors": 0,
         "signups": 0,
-        "exercisesSeen": 2,
-        "days": 2,
-        "medianExercisesPerVisit": 1,
-        "medianSecs": 592,
+        "exercisesSeen": 0,
+        "days": 0,
+        "medianExercisesPerVisit": null,
+        "medianSecs": null,
         "another": 0,
-        "picked": 1,
+        "picked": 0,
         "shares": 0,
         "sharePresses": 0,
         "instagram": 0
       },
-      "series": [
-        {
-          "t": "2026-11-30T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T16:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-11-30T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-30T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T02:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T03:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-01T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        }
-      ],
-      "exercises": [
-        {
-          "key": 38,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": null
-        },
-        {
-          "key": 39,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 592
-        }
-      ],
+      "series": [],
+      "exercises": [],
       "readDepth": [
         {
           "key": "1",
-          "n": 2
+          "n": 0
         },
         {
           "key": "2",
@@ -200,71 +64,15 @@
           "n": 0
         }
       ],
-      "entries": [
-        {
-          "key": "/39/",
-          "n": 1
-        },
-        {
-          "key": "/",
-          "n": 1
-        }
-      ],
-      "moves": [
-        {
-          "key": "list",
-          "n": 1
-        }
-      ],
-      "sources": [
-        {
-          "key": "internal",
-          "n": 1
-        },
-        {
-          "key": "direct",
-          "n": 1
-        }
-      ],
-      "referrers": [
-        {
-          "key": "exercisesfortherecoveryofchildhood.com",
-          "n": 1
-        }
-      ],
+      "entries": [],
+      "moves": [],
+      "sources": [],
+      "referrers": [],
       "campaigns": [],
-      "countries": [
-        {
-          "key": "US",
-          "n": 2
-        }
-      ],
-      "cities": [
-        {
-          "key": "Portland, Maine",
-          "n": 1
-        },
-        {
-          "key": "San Jose, California",
-          "n": 1
-        }
-      ],
-      "devices": [
-        {
-          "key": "desktop",
-          "n": 2
-        }
-      ],
-      "browsers": [
-        {
-          "key": "Safari",
-          "n": 1
-        },
-        {
-          "key": "Other",
-          "n": 1
-        }
-      ],
+      "countries": [],
+      "cities": [],
+      "devices": [],
+      "browsers": [],
       "signupsBySource": [],
       "signupsByEntry": [],
       "links": [],
@@ -281,8 +89,8 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-11-24T09:27:37.673Z",
-      "to": "2026-12-01T09:27:37.673Z",
+      "from": "2026-11-25T05:58:06.090Z",
+      "to": "2026-12-02T05:58:06.090Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -583,8 +391,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-01T09:27:37.673Z",
-      "to": "2026-12-01T09:27:37.673Z",
+      "from": "2026-11-02T05:58:06.090Z",
+      "to": "2026-12-02T05:58:06.090Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -1494,8 +1302,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-01T09:27:37.673Z",
-      "to": "2026-12-01T09:27:37.673Z",
+      "from": "2025-12-02T05:58:06.090Z",
+      "to": "2026-12-02T05:58:06.090Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2406,7 +2214,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-01T09:27:37.673Z",
+      "to": "2026-12-02T05:58:06.090Z",
       "available": true,
       "granularity": "day",
       "totals": {
