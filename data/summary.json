@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T01:57:21.928Z",
+  "generated": "2026-12-07T21:59:49.832Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -11,22 +11,22 @@
   "total": 62,
   "span": {
     "first": "2026-11-07T10:46:54.718Z",
-    "days": 30
+    "days": 31
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-06T01:57:21.928Z",
-      "to": "2026-12-07T01:57:21.928Z",
+      "from": "2026-12-06T21:59:49.832Z",
+      "to": "2026-12-07T21:59:49.832Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 1,
-        "visitors": 1,
+        "views": 20,
+        "visitors": 20,
         "signups": 0,
-        "exercisesSeen": 1,
+        "exercisesSeen": 20,
         "days": 1,
         "medianExercisesPerVisit": 1,
         "medianSecs": null,
@@ -37,106 +37,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "t": "2026-12-06T02:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T05:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-06T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-06T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-06T22:00:00.000Z",
           "views": 0,
@@ -156,11 +56,244 @@
           "t": "2026-12-07T01:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-07T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T13:00:00.000Z",
+          "views": 20,
+          "visitors": 20
+        },
+        {
+          "t": "2026-12-07T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-07T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
         }
       ],
       "exercises": [
         {
-          "key": 45,
+          "key": 1,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 2,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 3,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 4,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 5,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 6,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 7,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 8,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 9,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 10,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 11,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 12,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 13,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 14,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 15,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 16,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 17,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 18,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 48,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 60,
           "n": 1,
           "visitors": 1,
           "home": 1,
@@ -170,7 +303,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 1
+          "n": 20
         },
         {
           "key": "2",
@@ -197,39 +330,83 @@
         {
           "key": "/",
           "n": 1
+        },
+        {
+          "key": "/48/",
+          "n": 1
+        },
+        {
+          "key": "/1/",
+          "n": 1
+        },
+        {
+          "key": "/2/",
+          "n": 1
+        },
+        {
+          "key": "/3/",
+          "n": 1
+        },
+        {
+          "key": "/4/",
+          "n": 1
+        },
+        {
+          "key": "/5/",
+          "n": 1
+        },
+        {
+          "key": "/6/",
+          "n": 1
+        },
+        {
+          "key": "/7/",
+          "n": 1
+        },
+        {
+          "key": "/8/",
+          "n": 1
+        },
+        {
+          "key": "/9/",
+          "n": 1
+        },
+        {
+          "key": "/10/",
+          "n": 1
         }
       ],
       "moves": [],
       "sources": [
         {
           "key": "direct",
-          "n": 1
+          "n": 20
         }
       ],
       "referrers": [],
       "campaigns": [],
       "countries": [
         {
-          "key": "TW",
-          "n": 1
+          "key": "US",
+          "n": 20
         }
       ],
       "cities": [
         {
-          "key": "Hsinchu, Taiwan",
-          "n": 1
+          "key": "Council Bluffs, Iowa",
+          "n": 20
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 1
+          "n": 20
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 1
+          "n": 20
         }
       ],
       "signupsBySource": [],
@@ -248,30 +425,25 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-11-30T01:57:21.928Z",
-      "to": "2026-12-07T01:57:21.928Z",
+      "from": "2026-11-30T21:59:49.832Z",
+      "to": "2026-12-07T21:59:49.832Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 4,
-        "visitors": 4,
+        "views": 23,
+        "visitors": 23,
         "signups": 0,
-        "exercisesSeen": 4,
+        "exercisesSeen": 23,
         "days": 7,
         "medianExercisesPerVisit": 1,
-        "medianSecs": 592,
+        "medianSecs": null,
         "another": 0,
-        "picked": 1,
+        "picked": 0,
         "shares": 0,
         "sharePresses": 0,
         "instagram": 0
       },
       "series": [
-        {
-          "d": "2026-11-30",
-          "views": 1,
-          "visitors": 1
-        },
         {
           "d": "2026-12-01",
           "views": 1,
@@ -301,22 +473,146 @@
           "d": "2026-12-06",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-07",
+          "views": 20,
+          "visitors": 20
         }
       ],
       "exercises": [
+        {
+          "key": 1,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 2,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 3,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 4,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 5,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 6,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 7,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 8,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 9,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 10,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 11,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 12,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 13,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 14,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 15,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 16,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 17,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 18,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
         {
           "key": 38,
           "n": 1,
           "visitors": 1,
           "home": 1,
           "secs": null
-        },
-        {
-          "key": 39,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 592
         },
         {
           "key": 45,
@@ -326,7 +622,21 @@
           "secs": null
         },
         {
+          "key": 48,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
           "key": 55,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": null
+        },
+        {
+          "key": 60,
           "n": 1,
           "visitors": 1,
           "home": 1,
@@ -336,7 +646,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 4
+          "n": 23
         },
         {
           "key": "2",
@@ -362,40 +672,66 @@
       "entries": [
         {
           "key": "/",
-          "n": 3
+          "n": 4
         },
         {
-          "key": "/39/",
+          "key": "/48/",
           "n": 1
-        }
-      ],
-      "moves": [
+        },
         {
-          "key": "list",
+          "key": "/1/",
+          "n": 1
+        },
+        {
+          "key": "/2/",
+          "n": 1
+        },
+        {
+          "key": "/3/",
+          "n": 1
+        },
+        {
+          "key": "/4/",
+          "n": 1
+        },
+        {
+          "key": "/5/",
+          "n": 1
+        },
+        {
+          "key": "/6/",
+          "n": 1
+        },
+        {
+          "key": "/7/",
+          "n": 1
+        },
+        {
+          "key": "/8/",
+          "n": 1
+        },
+        {
+          "key": "/9/",
+          "n": 1
+        },
+        {
+          "key": "/10/",
           "n": 1
         }
       ],
+      "moves": [],
       "sources": [
         {
           "key": "direct",
-          "n": 3
-        },
-        {
-          "key": "internal",
-          "n": 1
+          "n": 23
         }
       ],
-      "referrers": [
-        {
-          "key": "exercisesfortherecoveryofchildhood.com",
-          "n": 1
-        }
-      ],
+      "referrers": [],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 3
+          "n": 22
         },
         {
           "key": "TW",
@@ -404,12 +740,12 @@
       ],
       "cities": [
         {
-          "key": "San Jose, California",
-          "n": 2
+          "key": "Council Bluffs, Iowa",
+          "n": 20
         },
         {
-          "key": "Portland, Maine",
-          "n": 1
+          "key": "San Jose, California",
+          "n": 2
         },
         {
           "key": "Hsinchu, Taiwan",
@@ -419,21 +755,17 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 4
+          "n": 23
         }
       ],
       "browsers": [
         {
+          "key": "Chrome",
+          "n": 21
+        },
+        {
           "key": "Other",
           "n": 2
-        },
-        {
-          "key": "Safari",
-          "n": 1
-        },
-        {
-          "key": "Chrome",
-          "n": 1
         }
       ],
       "signupsBySource": [],
@@ -452,30 +784,25 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-07T01:57:21.928Z",
-      "to": "2026-12-07T01:57:21.928Z",
-      "available": false,
+      "from": "2026-11-07T21:59:49.832Z",
+      "to": "2026-12-07T21:59:49.832Z",
+      "available": true,
       "granularity": "day",
       "totals": {
-        "views": 181,
-        "visitors": 119,
+        "views": 193,
+        "visitors": 136,
         "signups": 1,
-        "exercisesSeen": 59,
+        "exercisesSeen": 58,
         "days": 30,
         "medianExercisesPerVisit": 1,
         "medianSecs": 2,
         "another": 32,
-        "picked": 29,
+        "picked": 25,
         "shares": 0,
         "sharePresses": 1,
         "instagram": 1
       },
       "series": [
-        {
-          "d": "2026-11-07",
-          "views": 8,
-          "visitors": 3
-        },
         {
           "d": "2026-11-08",
           "views": 1,
@@ -620,15 +947,48 @@
           "d": "2026-12-06",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-07",
+          "views": 20,
+          "visitors": 20
         }
       ],
       "exercises": [
         {
           "key": 1,
-          "n": 6,
-          "visitors": 6,
+          "n": 7,
+          "visitors": 7,
           "home": 0,
           "secs": 3
+        },
+        {
+          "key": 3,
+          "n": 6,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 5,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 2
+        },
+        {
+          "key": 6,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 3
+        },
+        {
+          "key": 14,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 1
         },
         {
           "key": 40,
@@ -641,32 +1001,25 @@
           "key": 2,
           "n": 5,
           "visitors": 5,
-          "home": 1,
-          "secs": 12
-        },
-        {
-          "key": 3,
-          "n": 5,
-          "visitors": 4,
           "home": 0,
-          "secs": 2
+          "secs": 10
         },
         {
-          "key": 5,
+          "key": 7,
           "n": 5,
           "visitors": 5,
-          "home": 1,
-          "secs": 2
-        },
-        {
-          "key": 6,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 3
+          "home": 0,
+          "secs": 1
         },
         {
           "key": 8,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 10,
           "n": 5,
           "visitors": 5,
           "home": 0,
@@ -676,22 +1029,43 @@
           "key": 11,
           "n": 5,
           "visitors": 5,
-          "home": 1,
+          "home": 0,
           "secs": 1
         },
         {
-          "key": 14,
+          "key": 12,
           "n": 5,
           "visitors": 5,
-          "home": 1,
+          "home": 0,
           "secs": 1
         },
         {
-          "key": 19,
+          "key": 13,
           "n": 5,
           "visitors": 5,
           "home": 0,
           "secs": 2
+        },
+        {
+          "key": 15,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 17,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 18,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
         },
         {
           "key": 21,
@@ -708,53 +1082,32 @@
           "secs": 7
         },
         {
-          "key": 7,
+          "key": 4,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 10,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 12,
+          "key": 9,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 13,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 15,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 17,
+          "key": 16,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 18,
+          "key": 19,
           "n": 4,
           "visitors": 4,
           "home": 0,
-          "secs": 1
+          "secs": 9
         },
         {
           "key": 20,
@@ -776,27 +1129,6 @@
           "visitors": 4,
           "home": 1,
           "secs": 4
-        },
-        {
-          "key": 4,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 9,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 16,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
         },
         {
           "key": 32,
@@ -834,13 +1166,6 @@
           "secs": 5
         },
         {
-          "key": 42,
-          "n": 3,
-          "visitors": 3,
-          "home": 1,
-          "secs": 5
-        },
-        {
           "key": 45,
           "n": 3,
           "visitors": 3,
@@ -853,13 +1178,6 @@
           "visitors": 3,
           "home": 2,
           "secs": 3
-        },
-        {
-          "key": 54,
-          "n": 3,
-          "visitors": 2,
-          "home": 0,
-          "secs": 2
         },
         {
           "key": 55,
@@ -881,6 +1199,13 @@
           "visitors": 3,
           "home": 1,
           "secs": 5
+        },
+        {
+          "key": 60,
+          "n": 3,
+          "visitors": 2,
+          "home": 1,
+          "secs": 2
         },
         {
           "key": 26,
@@ -918,14 +1243,21 @@
           "secs": 9
         },
         {
-          "key": 37,
+          "key": 42,
           "n": 2,
           "visitors": 2,
-          "home": 1,
-          "secs": 22
+          "home": 0,
+          "secs": 1
         },
         {
           "key": 44,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": null
+        },
+        {
+          "key": 48,
           "n": 2,
           "visitors": 2,
           "home": 0,
@@ -953,11 +1285,11 @@
           "secs": 5
         },
         {
-          "key": 60,
+          "key": 54,
           "n": 2,
           "visitors": 1,
           "home": 0,
-          "secs": 2
+          "secs": 3
         },
         {
           "key": 61,
@@ -1002,6 +1334,13 @@
           "secs": null
         },
         {
+          "key": 37,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
           "key": 43,
           "n": 1,
           "visitors": 1,
@@ -1009,25 +1348,11 @@
           "secs": 14
         },
         {
-          "key": 48,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
           "key": 50,
           "n": 1,
           "visitors": 1,
           "home": 0,
           "secs": null
-        },
-        {
-          "key": 58,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 3
         },
         {
           "key": 62,
@@ -1040,11 +1365,11 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 115
+          "n": 134
         },
         {
           "key": "2",
-          "n": 1
+          "n": 0
         },
         {
           "key": "3",
@@ -1052,7 +1377,7 @@
         },
         {
           "key": "4–5",
-          "n": 1
+          "n": 0
         },
         {
           "key": "6–10",
@@ -1066,51 +1391,51 @@
       "entries": [
         {
           "key": "/",
-          "n": 29
+          "n": 27
         },
         {
           "key": "/1/",
-          "n": 4
-        },
-        {
-          "key": "/21/",
-          "n": 3
+          "n": 5
         },
         {
           "key": "/17/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/6/",
-          "n": 3
-        },
-        {
-          "key": "/24/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/13/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/15/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/3/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/8/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/11/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/14/",
-          "n": 3
+          "n": 4
+        },
+        {
+          "key": "/12/",
+          "n": 4
+        },
+        {
+          "key": "/10/",
+          "n": 4
         }
       ],
       "moves": [
@@ -1120,17 +1445,17 @@
         },
         {
           "key": "list",
-          "n": 29
+          "n": 25
         }
       ],
       "sources": [
         {
           "key": "direct",
-          "n": 115
+          "n": 131
         },
         {
           "key": "internal",
-          "n": 61
+          "n": 57
         },
         {
           "key": "referral",
@@ -1148,7 +1473,7 @@
       "referrers": [
         {
           "key": "exercisesfortherecoveryofchildhood.com",
-          "n": 61
+          "n": 57
         },
         {
           "key": "peternilsson.us",
@@ -1167,19 +1492,19 @@
       "countries": [
         {
           "key": "US",
-          "n": 100
+          "n": 113
         },
         {
           "key": "FR",
           "n": 52
         },
         {
-          "key": "GB",
+          "key": "BR",
           "n": 5
         },
         {
-          "key": "BR",
-          "n": 5
+          "key": "GB",
+          "n": 4
         },
         {
           "key": "CO",
@@ -1252,6 +1577,10 @@
           "n": 51
         },
         {
+          "key": "Council Bluffs, Iowa",
+          "n": 21
+        },
+        {
           "key": "Portland, Maine",
           "n": 8
         },
@@ -1260,19 +1589,11 @@
           "n": 6
         },
         {
-          "key": "Miami, Florida",
-          "n": 5
-        },
-        {
-          "key": "London, England",
-          "n": 3
-        },
-        {
           "key": "New York City, New York",
           "n": 3
         },
         {
-          "key": "Margate, Florida",
+          "key": "London, England",
           "n": 2
         },
         {
@@ -1322,26 +1643,26 @@
         {
           "key": "San Antonio, Texas",
           "n": 1
+        },
+        {
+          "key": "Mountain View, California",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 167
+          "n": 187
         },
         {
           "key": "mobile",
-          "n": 9
-        },
-        {
-          "key": "tablet",
-          "n": 5
+          "n": 6
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 101
+          "n": 121
         },
         {
           "key": "Firefox",
@@ -1349,7 +1670,7 @@
         },
         {
           "key": "Safari",
-          "n": 22
+          "n": 14
         },
         {
           "key": "Other",
@@ -1392,16 +1713,16 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-07T01:57:21.928Z",
-      "to": "2026-12-07T01:57:21.928Z",
+      "from": "2025-12-07T21:59:49.832Z",
+      "to": "2026-12-07T21:59:49.832Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 181,
-        "visitors": 119,
+        "views": 201,
+        "visitors": 139,
         "signups": 1,
         "exercisesSeen": 59,
-        "days": 30,
+        "days": 31,
         "medianExercisesPerVisit": 1,
         "medianSecs": 2,
         "another": 32,
@@ -1560,15 +1881,69 @@
           "d": "2026-12-06",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-07",
+          "views": 20,
+          "visitors": 20
         }
       ],
       "exercises": [
         {
           "key": 1,
+          "n": 7,
+          "visitors": 7,
+          "home": 0,
+          "secs": 3
+        },
+        {
+          "key": 2,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 12
+        },
+        {
+          "key": 3,
+          "n": 6,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 5,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 2
+        },
+        {
+          "key": 6,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 3
+        },
+        {
+          "key": 8,
           "n": 6,
           "visitors": 6,
           "home": 0,
-          "secs": 3
+          "secs": 2
+        },
+        {
+          "key": 11,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 1
+        },
+        {
+          "key": 14,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 1
         },
         {
           "key": 40,
@@ -1578,52 +1953,52 @@
           "secs": 10
         },
         {
-          "key": 2,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 12
-        },
-        {
-          "key": 3,
-          "n": 5,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 5,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 2
-        },
-        {
-          "key": 6,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 3
-        },
-        {
-          "key": 8,
+          "key": 7,
           "n": 5,
           "visitors": 5,
           "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 11,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
           "secs": 1
         },
         {
-          "key": 14,
+          "key": 10,
           "n": 5,
           "visitors": 5,
-          "home": 1,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 12,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 13,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 15,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 17,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 18,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
           "secs": 1
         },
         {
@@ -1648,49 +2023,21 @@
           "secs": 7
         },
         {
-          "key": 7,
+          "key": 4,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 10,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 12,
+          "key": 9,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 13,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 15,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 17,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 18,
+          "key": 16,
           "n": 4,
           "visitors": 4,
           "home": 0,
@@ -1716,27 +2063,6 @@
           "visitors": 4,
           "home": 1,
           "secs": 4
-        },
-        {
-          "key": 4,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 9,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 16,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
         },
         {
           "key": 32,
@@ -1823,6 +2149,13 @@
           "secs": 5
         },
         {
+          "key": 60,
+          "n": 3,
+          "visitors": 2,
+          "home": 1,
+          "secs": 2
+        },
+        {
           "key": 26,
           "n": 2,
           "visitors": 2,
@@ -1872,6 +2205,13 @@
           "secs": null
         },
         {
+          "key": 48,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": null
+        },
+        {
           "key": 49,
           "n": 2,
           "visitors": 2,
@@ -1891,13 +2231,6 @@
           "visitors": 2,
           "home": 1,
           "secs": 5
-        },
-        {
-          "key": 60,
-          "n": 2,
-          "visitors": 1,
-          "home": 0,
-          "secs": 2
         },
         {
           "key": 61,
@@ -1949,13 +2282,6 @@
           "secs": 14
         },
         {
-          "key": 48,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
           "key": 50,
           "n": 1,
           "visitors": 1,
@@ -1980,7 +2306,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 115
+          "n": 135
         },
         {
           "key": "2",
@@ -2006,51 +2332,51 @@
       "entries": [
         {
           "key": "/",
-          "n": 29
+          "n": 30
         },
         {
           "key": "/1/",
-          "n": 4
-        },
-        {
-          "key": "/21/",
-          "n": 3
+          "n": 5
         },
         {
           "key": "/17/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/6/",
-          "n": 3
-        },
-        {
-          "key": "/24/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/13/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/15/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/3/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/8/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/11/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/14/",
-          "n": 3
+          "n": 4
+        },
+        {
+          "key": "/12/",
+          "n": 4
+        },
+        {
+          "key": "/10/",
+          "n": 4
         }
       ],
       "moves": [
@@ -2066,7 +2392,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 115
+          "n": 135
         },
         {
           "key": "internal",
@@ -2107,7 +2433,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 100
+          "n": 120
         },
         {
           "key": "FR",
@@ -2192,6 +2518,10 @@
           "n": 51
         },
         {
+          "key": "Council Bluffs, Iowa",
+          "n": 21
+        },
+        {
           "key": "Portland, Maine",
           "n": 8
         },
@@ -2258,16 +2588,12 @@
         {
           "key": "Indianapolis, Indiana",
           "n": 1
-        },
-        {
-          "key": "San Antonio, Texas",
-          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 167
+          "n": 187
         },
         {
           "key": "mobile",
@@ -2281,7 +2607,7 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 101
+          "n": 121
         },
         {
           "key": "Firefox",
@@ -2333,15 +2659,15 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-07T01:57:21.928Z",
+      "to": "2026-12-07T21:59:49.832Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 181,
-        "visitors": 119,
+        "views": 201,
+        "visitors": 139,
         "signups": 1,
         "exercisesSeen": 59,
-        "days": 30,
+        "days": 31,
         "medianExercisesPerVisit": 1,
         "medianSecs": 2,
         "another": 32,
@@ -2500,15 +2826,69 @@
           "d": "2026-12-06",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-07",
+          "views": 20,
+          "visitors": 20
         }
       ],
       "exercises": [
         {
           "key": 1,
+          "n": 7,
+          "visitors": 7,
+          "home": 0,
+          "secs": 3
+        },
+        {
+          "key": 2,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 12
+        },
+        {
+          "key": 3,
+          "n": 6,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 5,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 2
+        },
+        {
+          "key": 6,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 3
+        },
+        {
+          "key": 8,
           "n": 6,
           "visitors": 6,
           "home": 0,
-          "secs": 3
+          "secs": 2
+        },
+        {
+          "key": 11,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 1
+        },
+        {
+          "key": 14,
+          "n": 6,
+          "visitors": 6,
+          "home": 1,
+          "secs": 1
         },
         {
           "key": 40,
@@ -2518,52 +2898,52 @@
           "secs": 10
         },
         {
-          "key": 2,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 12
-        },
-        {
-          "key": 3,
-          "n": 5,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 5,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 2
-        },
-        {
-          "key": 6,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 3
-        },
-        {
-          "key": 8,
+          "key": 7,
           "n": 5,
           "visitors": 5,
           "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 11,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
           "secs": 1
         },
         {
-          "key": 14,
+          "key": 10,
           "n": 5,
           "visitors": 5,
-          "home": 1,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 12,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 13,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 15,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 17,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 18,
+          "n": 5,
+          "visitors": 5,
+          "home": 0,
           "secs": 1
         },
         {
@@ -2588,49 +2968,21 @@
           "secs": 7
         },
         {
-          "key": 7,
+          "key": 4,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 10,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 12,
+          "key": 9,
           "n": 4,
           "visitors": 4,
           "home": 0,
           "secs": 1
         },
         {
-          "key": 13,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 15,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 2
-        },
-        {
-          "key": 17,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 18,
+          "key": 16,
           "n": 4,
           "visitors": 4,
           "home": 0,
@@ -2656,27 +3008,6 @@
           "visitors": 4,
           "home": 1,
           "secs": 4
-        },
-        {
-          "key": 4,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 9,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 16,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": 1
         },
         {
           "key": 32,
@@ -2763,6 +3094,13 @@
           "secs": 5
         },
         {
+          "key": 60,
+          "n": 3,
+          "visitors": 2,
+          "home": 1,
+          "secs": 2
+        },
+        {
           "key": 26,
           "n": 2,
           "visitors": 2,
@@ -2812,6 +3150,13 @@
           "secs": null
         },
         {
+          "key": 48,
+          "n": 2,
+          "visitors": 2,
+          "home": 0,
+          "secs": null
+        },
+        {
           "key": 49,
           "n": 2,
           "visitors": 2,
@@ -2831,13 +3176,6 @@
           "visitors": 2,
           "home": 1,
           "secs": 5
-        },
-        {
-          "key": 60,
-          "n": 2,
-          "visitors": 1,
-          "home": 0,
-          "secs": 2
         },
         {
           "key": 61,
@@ -2889,13 +3227,6 @@
           "secs": 14
         },
         {
-          "key": 48,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
           "key": 50,
           "n": 1,
           "visitors": 1,
@@ -2920,7 +3251,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 115
+          "n": 135
         },
         {
           "key": "2",
@@ -2946,51 +3277,51 @@
       "entries": [
         {
           "key": "/",
-          "n": 29
+          "n": 30
         },
         {
           "key": "/1/",
-          "n": 4
-        },
-        {
-          "key": "/21/",
-          "n": 3
+          "n": 5
         },
         {
           "key": "/17/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/6/",
-          "n": 3
-        },
-        {
-          "key": "/24/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/13/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/15/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/3/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/8/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/11/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "/14/",
-          "n": 3
+          "n": 4
+        },
+        {
+          "key": "/12/",
+          "n": 4
+        },
+        {
+          "key": "/10/",
+          "n": 4
         }
       ],
       "moves": [
@@ -3006,7 +3337,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 115
+          "n": 135
         },
         {
           "key": "internal",
@@ -3047,7 +3378,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 100
+          "n": 120
         },
         {
           "key": "FR",
@@ -3132,6 +3463,10 @@
           "n": 51
         },
         {
+          "key": "Council Bluffs, Iowa",
+          "n": 21
+        },
+        {
           "key": "Portland, Maine",
           "n": 8
         },
@@ -3198,16 +3533,12 @@
         {
           "key": "Indianapolis, Indiana",
           "n": 1
-        },
-        {
-          "key": "San Antonio, Texas",
-          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 167
+          "n": 187
         },
         {
           "key": "mobile",
@@ -3221,7 +3552,7 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 101
+          "n": 121
         },
         {
           "key": "Firefox",
