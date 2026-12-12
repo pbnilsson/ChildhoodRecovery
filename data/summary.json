@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T01:42:41.043Z",
+  "generated": "2026-12-12T10:39:37.318Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -18,8 +18,8 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-11T01:42:41.043Z",
-      "to": "2026-12-12T01:42:41.043Z",
+      "from": "2026-12-11T10:39:37.318Z",
+      "to": "2026-12-12T10:39:37.318Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -37,51 +37,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "t": "2026-12-11T02:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-11T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-11T11:00:00.000Z",
           "views": 0,
@@ -154,6 +109,51 @@
         },
         {
           "t": "2026-12-12T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T10:00:00.000Z",
           "views": 0,
           "visitors": 0
         }
@@ -248,16 +248,16 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-05T01:42:41.043Z",
-      "to": "2026-12-12T01:42:41.043Z",
+      "from": "2026-12-05T10:39:37.318Z",
+      "to": "2026-12-12T10:39:37.318Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 24,
-        "visitors": 24,
+        "views": 23,
+        "visitors": 23,
         "signups": 0,
-        "exercisesSeen": 23,
-        "days": 7,
+        "exercisesSeen": 22,
+        "days": 6,
         "medianExercisesPerVisit": 1,
         "medianSecs": 1,
         "another": 0,
@@ -267,11 +267,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "d": "2026-12-05",
-          "views": 1,
-          "visitors": 1
-        },
         {
           "d": "2026-12-06",
           "views": 1,
@@ -452,13 +447,6 @@
           "secs": null
         },
         {
-          "key": 55,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": null
-        },
-        {
           "key": 60,
           "n": 1,
           "visitors": 1,
@@ -469,7 +457,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 24
+          "n": 23
         },
         {
           "key": "2",
@@ -495,7 +483,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 5
+          "n": 4
         },
         {
           "key": "/48/",
@@ -546,7 +534,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 24
+          "n": 23
         }
       ],
       "referrers": [],
@@ -554,7 +542,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 22
+          "n": 21
         },
         {
           "key": "TW",
@@ -569,10 +557,6 @@
         {
           "key": "Council Bluffs, Iowa",
           "n": 20
-        },
-        {
-          "key": "San Jose, California",
-          "n": 1
         },
         {
           "key": "Hsinchu, Taiwan",
@@ -590,7 +574,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 23
+          "n": 22
         },
         {
           "key": "mobile",
@@ -601,10 +585,6 @@
         {
           "key": "Chrome",
           "n": 22
-        },
-        {
-          "key": "Other",
-          "n": 1
         },
         {
           "key": "Safari",
@@ -627,8 +607,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-12T01:42:41.043Z",
-      "to": "2026-12-12T01:42:41.043Z",
+      "from": "2026-11-12T10:39:37.318Z",
+      "to": "2026-12-12T10:39:37.318Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -1482,8 +1462,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-12T01:42:41.043Z",
-      "to": "2026-12-12T01:42:41.043Z",
+      "from": "2025-12-12T10:39:37.318Z",
+      "to": "2026-12-12T10:39:37.318Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2452,7 +2432,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-12T01:42:41.043Z",
+      "to": "2026-12-12T10:39:37.318Z",
       "available": true,
       "granularity": "day",
       "totals": {
