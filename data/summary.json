@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T00:20:02.238Z",
+  "generated": "2026-12-13T08:47:14.777Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -18,8 +18,8 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-12T00:20:02.238Z",
-      "to": "2026-12-13T00:20:02.238Z",
+      "from": "2026-12-12T08:47:14.777Z",
+      "to": "2026-12-13T08:47:14.777Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -89,16 +89,16 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-06T00:20:02.238Z",
-      "to": "2026-12-13T00:20:02.238Z",
+      "from": "2026-12-06T08:47:14.777Z",
+      "to": "2026-12-13T08:47:14.777Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 23,
-        "visitors": 23,
+        "views": 22,
+        "visitors": 22,
         "signups": 0,
-        "exercisesSeen": 22,
-        "days": 6,
+        "exercisesSeen": 21,
+        "days": 5,
         "medianExercisesPerVisit": 1,
         "medianSecs": 1,
         "another": 0,
@@ -108,11 +108,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "d": "2026-12-06",
-          "views": 1,
-          "visitors": 1
-        },
         {
           "d": "2026-12-07",
           "views": 20,
@@ -274,13 +269,6 @@
           "secs": null
         },
         {
-          "key": 45,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": null
-        },
-        {
           "key": 48,
           "n": 1,
           "visitors": 1,
@@ -298,7 +286,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 23
+          "n": 22
         },
         {
           "key": "2",
@@ -324,7 +312,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 4
+          "n": 3
         },
         {
           "key": "/48/",
@@ -375,7 +363,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 23
+          "n": 22
         }
       ],
       "referrers": [],
@@ -386,10 +374,6 @@
           "n": 21
         },
         {
-          "key": "TW",
-          "n": 1
-        },
-        {
           "key": "DE",
           "n": 1
         }
@@ -398,10 +382,6 @@
         {
           "key": "Council Bluffs, Iowa",
           "n": 20
-        },
-        {
-          "key": "Hsinchu, Taiwan",
-          "n": 1
         },
         {
           "key": "Boston, Massachusetts",
@@ -415,7 +395,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 22
+          "n": 21
         },
         {
           "key": "mobile",
@@ -425,7 +405,7 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 22
+          "n": 21
         },
         {
           "key": "Safari",
@@ -448,8 +428,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-13T00:20:02.238Z",
-      "to": "2026-12-13T00:20:02.238Z",
+      "from": "2026-11-13T08:47:14.777Z",
+      "to": "2026-12-13T08:47:14.777Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -1298,8 +1278,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-13T00:20:02.238Z",
-      "to": "2026-12-13T00:20:02.238Z",
+      "from": "2025-12-13T08:47:14.777Z",
+      "to": "2026-12-13T08:47:14.777Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2268,7 +2248,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-13T00:20:02.238Z",
+      "to": "2026-12-13T08:47:14.777Z",
       "available": true,
       "granularity": "day",
       "totals": {
