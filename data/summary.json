@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:14:55.446Z",
+  "generated": "2026-12-17T23:43:14.735Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -18,17 +18,17 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-16T15:14:55.446Z",
-      "to": "2026-12-17T15:14:55.446Z",
+      "from": "2026-12-16T23:43:14.735Z",
+      "to": "2026-12-17T23:43:14.735Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 1,
-        "visitors": 1,
+        "views": 0,
+        "visitors": 0,
         "signups": 0,
-        "exercisesSeen": 1,
-        "days": 1,
-        "medianExercisesPerVisit": 1,
+        "exercisesSeen": 0,
+        "days": 0,
+        "medianExercisesPerVisit": null,
         "medianSecs": null,
         "another": 0,
         "picked": 0,
@@ -36,141 +36,12 @@
         "sharePresses": 0,
         "instagram": 0
       },
-      "series": [
-        {
-          "t": "2026-12-16T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T18:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-16T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T02:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        }
-      ],
-      "exercises": [
-        {
-          "key": 3,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": null
-        }
-      ],
+      "series": [],
+      "exercises": [],
       "readDepth": [
         {
           "key": "1",
-          "n": 1
+          "n": 0
         },
         {
           "key": "2",
@@ -193,45 +64,15 @@
           "n": 0
         }
       ],
-      "entries": [
-        {
-          "key": "/",
-          "n": 1
-        }
-      ],
+      "entries": [],
       "moves": [],
-      "sources": [
-        {
-          "key": "direct",
-          "n": 1
-        }
-      ],
+      "sources": [],
       "referrers": [],
       "campaigns": [],
-      "countries": [
-        {
-          "key": "CH",
-          "n": 1
-        }
-      ],
-      "cities": [
-        {
-          "key": "Zürich, Zurich",
-          "n": 1
-        }
-      ],
-      "devices": [
-        {
-          "key": "desktop",
-          "n": 1
-        }
-      ],
-      "browsers": [
-        {
-          "key": "Chrome",
-          "n": 1
-        }
-      ],
+      "countries": [],
+      "cities": [],
+      "devices": [],
+      "browsers": [],
       "signupsBySource": [],
       "signupsByEntry": [],
       "links": [],
@@ -248,8 +89,8 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-10T15:14:55.446Z",
-      "to": "2026-12-17T15:14:55.446Z",
+      "from": "2026-12-10T23:43:14.735Z",
+      "to": "2026-12-17T23:43:14.735Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -439,8 +280,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-17T15:14:55.446Z",
-      "to": "2026-12-17T15:14:55.446Z",
+      "from": "2026-11-17T23:43:14.735Z",
+      "to": "2026-12-17T23:43:14.735Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -1264,8 +1105,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-17T15:14:55.446Z",
-      "to": "2026-12-17T15:14:55.446Z",
+      "from": "2025-12-17T23:43:14.735Z",
+      "to": "2026-12-17T23:43:14.735Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2259,7 +2100,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-17T15:14:55.446Z",
+      "to": "2026-12-17T23:43:14.735Z",
       "available": true,
       "granularity": "day",
       "totals": {
