@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:01:22.816Z",
+  "generated": "2026-12-17T01:29:20.468Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -18,8 +18,8 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-15T19:01:22.816Z",
-      "to": "2026-12-16T19:01:22.816Z",
+      "from": "2026-12-16T01:29:20.468Z",
+      "to": "2026-12-17T01:29:20.468Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -37,36 +37,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "t": "2026-12-15T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-16T02:00:00.000Z",
           "views": 0,
@@ -154,6 +124,36 @@
         },
         {
           "t": "2026-12-16T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T01:00:00.000Z",
           "views": 0,
           "visitors": 0
         }
@@ -248,8 +248,8 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-09T19:01:22.816Z",
-      "to": "2026-12-16T19:01:22.816Z",
+      "from": "2026-12-10T01:29:20.468Z",
+      "to": "2026-12-17T01:29:20.468Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -463,8 +463,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-16T19:01:22.816Z",
-      "to": "2026-12-16T19:01:22.816Z",
+      "from": "2026-11-17T01:29:20.468Z",
+      "to": "2026-12-17T01:29:20.468Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -1303,8 +1303,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-16T19:01:22.816Z",
-      "to": "2026-12-16T19:01:22.816Z",
+      "from": "2025-12-17T01:29:20.468Z",
+      "to": "2026-12-17T01:29:20.468Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2298,7 +2298,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-16T19:01:22.816Z",
+      "to": "2026-12-17T01:29:20.468Z",
       "available": true,
       "granularity": "day",
       "totals": {
