@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T23:44:30.617Z",
+  "generated": "2026-12-21T18:00:17.926Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -11,25 +11,25 @@
   "total": 62,
   "span": {
     "first": "2026-11-07T10:46:54.718Z",
-    "days": 44
+    "days": 45
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-19T23:44:30.617Z",
-      "to": "2026-12-20T23:44:30.617Z",
+      "from": "2026-12-20T18:00:17.926Z",
+      "to": "2026-12-21T18:00:17.926Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 4,
-        "visitors": 2,
+        "views": 3,
+        "visitors": 1,
         "signups": 0,
-        "exercisesSeen": 4,
+        "exercisesSeen": 3,
         "days": 1,
-        "medianExercisesPerVisit": 2,
-        "medianSecs": 58,
+        "medianExercisesPerVisit": 3,
+        "medianSecs": 104,
         "another": 0,
         "picked": 2,
         "shares": 0,
@@ -37,101 +37,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "t": "2026-12-20T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T02:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-20T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-20T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-20T19:00:00.000Z",
           "views": 0,
@@ -154,6 +59,101 @@
         },
         {
           "t": "2026-12-20T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-21T18:00:00.000Z",
           "views": 0,
           "visitors": 0
         }
@@ -179,19 +179,12 @@
           "visitors": 1,
           "home": 1,
           "secs": 104
-        },
-        {
-          "key": 41,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": 1
         }
       ],
       "readDepth": [
         {
           "key": "1",
-          "n": 1
+          "n": 0
         },
         {
           "key": "2",
@@ -217,7 +210,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 2
+          "n": 1
         }
       ],
       "moves": [
@@ -230,10 +223,6 @@
         {
           "key": "internal",
           "n": 2
-        },
-        {
-          "key": "direct",
-          "n": 1
         },
         {
           "key": "referral",
@@ -254,33 +243,25 @@
       "countries": [
         {
           "key": "US",
-          "n": 4
+          "n": 3
         }
       ],
       "cities": [
         {
           "key": "Ashburn, Virginia",
           "n": 3
-        },
-        {
-          "key": "San Jose, California",
-          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 4
+          "n": 3
         }
       ],
       "browsers": [
         {
           "key": "Edge",
           "n": 3
-        },
-        {
-          "key": "Other",
-          "n": 1
         }
       ],
       "signupsBySource": [],
@@ -299,13 +280,13 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-13T23:44:30.617Z",
-      "to": "2026-12-20T23:44:30.617Z",
+      "from": "2026-12-14T18:00:17.926Z",
+      "to": "2026-12-21T18:00:17.926Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 9,
-        "visitors": 7,
+        "views": 8,
+        "visitors": 6,
         "signups": 0,
         "exercisesSeen": 8,
         "days": 7,
@@ -320,8 +301,8 @@
       "series": [
         {
           "d": "2026-12-14",
-          "views": 2,
-          "visitors": 2
+          "views": 1,
+          "visitors": 1
         },
         {
           "d": "2026-12-15",
@@ -355,13 +336,6 @@
         }
       ],
       "exercises": [
-        {
-          "key": 44,
-          "n": 2,
-          "visitors": 2,
-          "home": 0,
-          "secs": null
-        },
         {
           "key": 1,
           "n": 1,
@@ -398,6 +372,13 @@
           "secs": 1
         },
         {
+          "key": 44,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": null
+        },
+        {
           "key": 47,
           "n": 1,
           "visitors": 1,
@@ -415,7 +396,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 6
+          "n": 5
         },
         {
           "key": "2",
@@ -445,7 +426,7 @@
         },
         {
           "key": "/44/",
-          "n": 2
+          "n": 1
         }
       ],
       "moves": [
@@ -456,11 +437,11 @@
       ],
       "sources": [
         {
-          "key": "direct",
-          "n": 4
+          "key": "internal",
+          "n": 3
         },
         {
-          "key": "internal",
+          "key": "direct",
           "n": 3
         },
         {
@@ -493,10 +474,6 @@
           "n": 6
         },
         {
-          "key": "FR",
-          "n": 1
-        },
-        {
           "key": "CH",
           "n": 1
         },
@@ -515,10 +492,6 @@
           "n": 2
         },
         {
-          "key": "Paris, Île-de-France",
-          "n": 1
-        },
-        {
           "key": "Washington, District of Columbia",
           "n": 1
         },
@@ -534,13 +507,13 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 9
+          "n": 8
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 4
+          "n": 3
         },
         {
           "key": "Edge",
@@ -567,16 +540,16 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-20T23:44:30.617Z",
-      "to": "2026-12-20T23:44:30.617Z",
+      "from": "2026-11-21T18:00:17.926Z",
+      "to": "2026-12-21T18:00:17.926Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 120,
-        "visitors": 111,
+        "views": 103,
+        "visitors": 94,
         "signups": 0,
-        "exercisesSeen": 48,
-        "days": 31,
+        "exercisesSeen": 45,
+        "days": 29,
         "medianExercisesPerVisit": 1,
         "medianSecs": 1,
         "another": 1,
@@ -586,16 +559,6 @@
         "instagram": 0
       },
       "series": [
-        {
-          "d": "2026-11-20",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "d": "2026-11-21",
-          "views": 16,
-          "visitors": 16
-        },
         {
           "d": "2026-11-22",
           "views": 3,
@@ -758,27 +721,6 @@
           "secs": 6
         },
         {
-          "key": 5,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 2
-        },
-        {
-          "key": 11,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 1
-        },
-        {
-          "key": 14,
-          "n": 5,
-          "visitors": 5,
-          "home": 1,
-          "secs": 1
-        },
-        {
           "key": 3,
           "n": 4,
           "visitors": 4,
@@ -786,38 +728,17 @@
           "secs": 1
         },
         {
-          "key": 7,
+          "key": 5,
           "n": 4,
           "visitors": 4,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 8,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 10,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
+          "home": 1,
           "secs": 2
         },
         {
-          "key": 12,
+          "key": 11,
           "n": 4,
           "visitors": 4,
-          "home": 0,
-          "secs": 1
-        },
-        {
-          "key": 18,
-          "n": 4,
-          "visitors": 4,
-          "home": 0,
+          "home": 1,
           "secs": 1
         },
         {
@@ -835,7 +756,35 @@
           "secs": 2
         },
         {
+          "key": 7,
+          "n": 3,
+          "visitors": 3,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 8,
+          "n": 3,
+          "visitors": 3,
+          "home": 0,
+          "secs": 1
+        },
+        {
           "key": 9,
+          "n": 3,
+          "visitors": 3,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 10,
+          "n": 3,
+          "visitors": 3,
+          "home": 0,
+          "secs": 2
+        },
+        {
+          "key": 12,
           "n": 3,
           "visitors": 3,
           "home": 0,
@@ -847,6 +796,13 @@
           "visitors": 3,
           "home": 0,
           "secs": 2
+        },
+        {
+          "key": 14,
+          "n": 3,
+          "visitors": 3,
+          "home": 0,
+          "secs": 1
         },
         {
           "key": 15,
@@ -864,6 +820,13 @@
         },
         {
           "key": 17,
+          "n": 3,
+          "visitors": 3,
+          "home": 0,
+          "secs": 1
+        },
+        {
+          "key": 18,
           "n": 3,
           "visitors": 3,
           "home": 0,
@@ -898,13 +861,6 @@
           "secs": 52
         },
         {
-          "key": 44,
-          "n": 3,
-          "visitors": 3,
-          "home": 0,
-          "secs": null
-        },
-        {
           "key": 22,
           "n": 2,
           "visitors": 2,
@@ -933,24 +889,10 @@
           "secs": null
         },
         {
-          "key": 40,
+          "key": 44,
           "n": 2,
           "visitors": 2,
-          "home": 1,
-          "secs": 10
-        },
-        {
-          "key": 41,
-          "n": 2,
-          "visitors": 2,
-          "home": 1,
-          "secs": 1
-        },
-        {
-          "key": 45,
-          "n": 2,
-          "visitors": 2,
-          "home": 1,
+          "home": 0,
           "secs": null
         },
         {
@@ -968,13 +910,6 @@
           "secs": 11
         },
         {
-          "key": 57,
-          "n": 2,
-          "visitors": 2,
-          "home": 0,
-          "secs": 5
-        },
-        {
           "key": 27,
           "n": 1,
           "visitors": 1,
@@ -989,32 +924,11 @@
           "secs": null
         },
         {
-          "key": 31,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
           "key": 32,
           "n": 1,
           "visitors": 1,
           "home": 0,
           "secs": 38
-        },
-        {
-          "key": 35,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
-        },
-        {
-          "key": 36,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": null
         },
         {
           "key": 39,
@@ -1024,11 +938,32 @@
           "secs": 592
         },
         {
+          "key": 40,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": 10
+        },
+        {
+          "key": 41,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": 1
+        },
+        {
           "key": 42,
           "n": 1,
           "visitors": 1,
           "home": 0,
           "secs": 1
+        },
+        {
+          "key": 45,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": null
         },
         {
           "key": 48,
@@ -1059,6 +994,13 @@
           "secs": null
         },
         {
+          "key": 57,
+          "n": 1,
+          "visitors": 1,
+          "home": 0,
+          "secs": 5
+        },
+        {
           "key": 59,
           "n": 1,
           "visitors": 1,
@@ -1083,7 +1025,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 109
+          "n": 92
         },
         {
           "key": "2",
@@ -1109,43 +1051,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 19
-        },
-        {
-          "key": "/8/",
-          "n": 4
-        },
-        {
-          "key": "/11/",
-          "n": 4
-        },
-        {
-          "key": "/14/",
-          "n": 4
-        },
-        {
-          "key": "/12/",
-          "n": 4
-        },
-        {
-          "key": "/10/",
-          "n": 4
-        },
-        {
-          "key": "/18/",
-          "n": 4
-        },
-        {
-          "key": "/7/",
-          "n": 4
-        },
-        {
-          "key": "/5/",
-          "n": 4
-        },
-        {
-          "key": "/44/",
-          "n": 3
+          "n": 18
         },
         {
           "key": "/1/",
@@ -1153,6 +1059,42 @@
         },
         {
           "key": "/2/",
+          "n": 3
+        },
+        {
+          "key": "/3/",
+          "n": 3
+        },
+        {
+          "key": "/4/",
+          "n": 3
+        },
+        {
+          "key": "/5/",
+          "n": 3
+        },
+        {
+          "key": "/6/",
+          "n": 3
+        },
+        {
+          "key": "/7/",
+          "n": 3
+        },
+        {
+          "key": "/8/",
+          "n": 3
+        },
+        {
+          "key": "/9/",
+          "n": 3
+        },
+        {
+          "key": "/10/",
+          "n": 3
+        },
+        {
+          "key": "/11/",
           "n": 3
         }
       ],
@@ -1169,7 +1111,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 107
+          "n": 90
         },
         {
           "key": "internal",
@@ -1206,34 +1148,14 @@
         },
         {
           "key": "US",
-          "n": 52
+          "n": 43
         },
         {
           "key": "BR",
-          "n": 3
+          "n": 2
         },
         {
           "key": "GB",
-          "n": 2
-        },
-        {
-          "key": "CO",
-          "n": 2
-        },
-        {
-          "key": "IE",
-          "n": 2
-        },
-        {
-          "key": "ES",
-          "n": 1
-        },
-        {
-          "key": "XK",
-          "n": 1
-        },
-        {
-          "key": "SV",
           "n": 1
         },
         {
@@ -1246,6 +1168,10 @@
         },
         {
           "key": "CH",
+          "n": 1
+        },
+        {
+          "key": "IE",
           "n": 1
         }
       ],
@@ -1271,84 +1197,72 @@
           "n": 3
         },
         {
-          "key": "Bogotá, Bogota D.C.",
-          "n": 2
+          "key": "Goiânia, Goiás",
+          "n": 1
+        },
+        {
+          "key": "Americana, São Paulo",
+          "n": 1
+        },
+        {
+          "key": "South Hadley, Massachusetts",
+          "n": 1
+        },
+        {
+          "key": "Homestead, Florida",
+          "n": 1
+        },
+        {
+          "key": "Philadelphia, Pennsylvania",
+          "n": 1
+        },
+        {
+          "key": "Manchester, England",
+          "n": 1
+        },
+        {
+          "key": "Hsinchu, Taiwan",
+          "n": 1
+        },
+        {
+          "key": "Boston, Massachusetts",
+          "n": 1
+        },
+        {
+          "key": "Berlin, State of Berlin",
+          "n": 1
+        },
+        {
+          "key": "Washington, District of Columbia",
+          "n": 1
+        },
+        {
+          "key": "Zürich, Zurich",
+          "n": 1
         },
         {
           "key": "Dublin, Leinster",
-          "n": 2
-        },
-        {
-          "key": "London, England",
-          "n": 1
-        },
-        {
-          "key": "Freeport, New York",
-          "n": 1
-        },
-        {
-          "key": "Greensboro, North Carolina",
-          "n": 1
-        },
-        {
-          "key": "Roanoke, Indiana",
-          "n": 1
-        },
-        {
-          "key": "Baños de Montemayor, Extremadura",
-          "n": 1
-        },
-        {
-          "key": "Roxboro, North Carolina",
-          "n": 1
-        },
-        {
-          "key": "Suva Reka, Komuna e Thërandës",
-          "n": 1
-        },
-        {
-          "key": "New York City, New York",
-          "n": 1
-        },
-        {
-          "key": "Pittsburgh, Pennsylvania",
-          "n": 1
-        },
-        {
-          "key": "Belém, Pará",
-          "n": 1
-        },
-        {
-          "key": "Spartanburg, South Carolina",
-          "n": 1
-        },
-        {
-          "key": "Knoxville, Tennessee",
-          "n": 1
-        },
-        {
-          "key": "San Salvador, San Salvador Department",
           "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 118
+          "n": 102
         },
         {
           "key": "mobile",
-          "n": 2
+          "n": 1
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 101
+          "n": 85
         },
         {
           "key": "Safari",
-          "n": 10
+          "n": 9
         },
         {
           "key": "Other",
@@ -1375,8 +1289,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-20T23:44:30.617Z",
-      "to": "2026-12-20T23:44:30.617Z",
+      "from": "2025-12-21T18:00:17.926Z",
+      "to": "2026-12-21T18:00:17.926Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2401,7 +2315,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-20T23:44:30.617Z",
+      "to": "2026-12-21T18:00:17.926Z",
       "available": true,
       "granularity": "day",
       "totals": {
