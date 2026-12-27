@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T23:50:29.587Z",
+  "generated": "2026-12-27T15:29:35.375Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -11,15 +11,15 @@
   "total": 62,
   "span": {
     "first": "2026-11-07T10:46:54.718Z",
-    "days": 50
+    "days": 51
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-25T23:50:29.587Z",
-      "to": "2026-12-26T23:50:29.587Z",
+      "from": "2026-12-26T15:29:35.375Z",
+      "to": "2026-12-27T15:29:35.375Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -89,18 +89,18 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-19T23:50:29.587Z",
-      "to": "2026-12-26T23:50:29.587Z",
+      "from": "2026-12-20T15:29:35.375Z",
+      "to": "2026-12-27T15:29:35.375Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 7,
-        "visitors": 5,
+        "views": 6,
+        "visitors": 4,
         "signups": 0,
-        "exercisesSeen": 7,
+        "exercisesSeen": 6,
         "days": 6,
         "medianExercisesPerVisit": 1,
-        "medianSecs": 58,
+        "medianSecs": 104,
         "another": 0,
         "picked": 2,
         "shares": 0,
@@ -110,8 +110,8 @@
       "series": [
         {
           "d": "2026-12-20",
-          "views": 4,
-          "visitors": 2
+          "views": 3,
+          "visitors": 1
         },
         {
           "d": "2026-12-21",
@@ -169,13 +169,6 @@
           "secs": 104
         },
         {
-          "key": 41,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": 1
-        },
-        {
           "key": 47,
           "n": 1,
           "visitors": 1,
@@ -193,7 +186,7 @@
       "readDepth": [
         {
           "key": "1",
-          "n": 4
+          "n": 3
         },
         {
           "key": "2",
@@ -219,7 +212,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 5
+          "n": 4
         }
       ],
       "moves": [
@@ -231,7 +224,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 4
+          "n": 3
         },
         {
           "key": "internal",
@@ -256,7 +249,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 6
+          "n": 5
         },
         {
           "key": "DE",
@@ -267,10 +260,6 @@
         {
           "key": "Ashburn, Virginia",
           "n": 3
-        },
-        {
-          "key": "San Jose, California",
-          "n": 1
         },
         {
           "key": "North Chicago, Illinois",
@@ -288,7 +277,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 6
+          "n": 5
         },
         {
           "key": "mobile",
@@ -301,12 +290,12 @@
           "n": 3
         },
         {
-          "key": "Other",
+          "key": "Chrome",
           "n": 2
         },
         {
-          "key": "Chrome",
-          "n": 2
+          "key": "Other",
+          "n": 1
         }
       ],
       "signupsBySource": [],
@@ -325,8 +314,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-26T23:50:29.587Z",
-      "to": "2026-12-26T23:50:29.587Z",
+      "from": "2026-11-27T15:29:35.375Z",
+      "to": "2026-12-27T15:29:35.375Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -986,8 +975,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-26T23:50:29.587Z",
-      "to": "2026-12-26T23:50:29.587Z",
+      "from": "2025-12-27T15:29:35.375Z",
+      "to": "2026-12-27T15:29:35.375Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2037,7 +2026,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-26T23:50:29.587Z",
+      "to": "2026-12-27T15:29:35.375Z",
       "available": true,
       "granularity": "day",
       "totals": {
