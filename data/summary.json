@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T15:29:35.375Z",
+  "generated": "2026-12-28T00:05:23.220Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -18,8 +18,8 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-26T15:29:35.375Z",
-      "to": "2026-12-27T15:29:35.375Z",
+      "from": "2026-12-27T00:05:23.220Z",
+      "to": "2026-12-28T00:05:23.220Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -89,35 +89,25 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-20T15:29:35.375Z",
-      "to": "2026-12-27T15:29:35.375Z",
+      "from": "2026-12-21T00:05:23.220Z",
+      "to": "2026-12-28T00:05:23.220Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 6,
-        "visitors": 4,
+        "views": 3,
+        "visitors": 3,
         "signups": 0,
-        "exercisesSeen": 6,
-        "days": 6,
+        "exercisesSeen": 3,
+        "days": 4,
         "medianExercisesPerVisit": 1,
-        "medianSecs": 104,
+        "medianSecs": null,
         "another": 0,
-        "picked": 2,
+        "picked": 0,
         "shares": 0,
         "sharePresses": 0,
         "instagram": 0
       },
       "series": [
-        {
-          "d": "2026-12-20",
-          "views": 3,
-          "visitors": 1
-        },
-        {
-          "d": "2026-12-21",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "d": "2026-12-22",
           "views": 2,
@@ -141,32 +131,11 @@
       ],
       "exercises": [
         {
-          "key": 1,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 339
-        },
-        {
-          "key": 2,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 11
-        },
-        {
           "key": 7,
           "n": 1,
           "visitors": 1,
           "home": 1,
           "secs": null
-        },
-        {
-          "key": 33,
-          "n": 1,
-          "visitors": 1,
-          "home": 1,
-          "secs": 104
         },
         {
           "key": 47,
@@ -194,7 +163,7 @@
         },
         {
           "key": "3",
-          "n": 1
+          "n": 0
         },
         {
           "key": "4–5",
@@ -212,44 +181,22 @@
       "entries": [
         {
           "key": "/",
-          "n": 4
+          "n": 3
         }
       ],
-      "moves": [
-        {
-          "key": "list",
-          "n": 2
-        }
-      ],
+      "moves": [],
       "sources": [
         {
           "key": "direct",
           "n": 3
-        },
-        {
-          "key": "internal",
-          "n": 2
-        },
-        {
-          "key": "referral",
-          "n": 1
         }
       ],
-      "referrers": [
-        {
-          "key": "exercisesfortherecoveryofchildhood.com",
-          "n": 2
-        },
-        {
-          "key": "peternilsson.us",
-          "n": 1
-        }
-      ],
+      "referrers": [],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 5
+          "n": 2
         },
         {
           "key": "DE",
@@ -257,10 +204,6 @@
         }
       ],
       "cities": [
-        {
-          "key": "Ashburn, Virginia",
-          "n": 3
-        },
         {
           "key": "North Chicago, Illinois",
           "n": 1
@@ -277,7 +220,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 5
+          "n": 2
         },
         {
           "key": "mobile",
@@ -285,10 +228,6 @@
         }
       ],
       "browsers": [
-        {
-          "key": "Edge",
-          "n": 3
-        },
         {
           "key": "Chrome",
           "n": 2
@@ -314,8 +253,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-27T15:29:35.375Z",
-      "to": "2026-12-27T15:29:35.375Z",
+      "from": "2026-11-28T00:05:23.220Z",
+      "to": "2026-12-28T00:05:23.220Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -975,8 +914,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-27T15:29:35.375Z",
-      "to": "2026-12-27T15:29:35.375Z",
+      "from": "2025-12-28T00:05:23.220Z",
+      "to": "2026-12-28T00:05:23.220Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2026,7 +1965,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-27T15:29:35.375Z",
+      "to": "2026-12-28T00:05:23.220Z",
       "available": true,
       "granularity": "day",
       "totals": {
