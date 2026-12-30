@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T01:25:39.907Z",
+  "generated": "2026-12-30T16:20:15.290Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -11,88 +11,17 @@
   "total": 62,
   "span": {
     "first": "2026-11-07T10:46:54.718Z",
-    "days": 53
+    "days": 54
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-29T01:25:39.907Z",
-      "to": "2026-12-30T01:25:39.907Z",
+      "from": "2026-12-29T16:20:15.290Z",
+      "to": "2026-12-30T16:20:15.290Z",
       "available": true,
       "granularity": "hour",
-      "totals": {
-        "views": 0,
-        "visitors": 0,
-        "signups": 0,
-        "exercisesSeen": 0,
-        "days": 0,
-        "medianExercisesPerVisit": null,
-        "medianSecs": null,
-        "another": 0,
-        "picked": 0,
-        "shares": 0,
-        "sharePresses": 0,
-        "instagram": 0
-      },
-      "series": [],
-      "exercises": [],
-      "readDepth": [
-        {
-          "key": "1",
-          "n": 0
-        },
-        {
-          "key": "2",
-          "n": 0
-        },
-        {
-          "key": "3",
-          "n": 0
-        },
-        {
-          "key": "4–5",
-          "n": 0
-        },
-        {
-          "key": "6–10",
-          "n": 0
-        },
-        {
-          "key": "11+",
-          "n": 0
-        }
-      ],
-      "entries": [],
-      "moves": [],
-      "sources": [],
-      "referrers": [],
-      "campaigns": [],
-      "countries": [],
-      "cities": [],
-      "devices": [],
-      "browsers": [],
-      "signupsBySource": [],
-      "signupsByEntry": [],
-      "links": [],
-      "shareWays": [],
-      "sharedExercises": [],
-      "instagramFrom": [],
-      "dataCenter": {
-        "views": 0,
-        "visits": 0,
-        "places": []
-      }
-    },
-    "week": {
-      "key": "week",
-      "label": "Last week",
-      "short": "Week",
-      "from": "2026-12-23T01:25:39.907Z",
-      "to": "2026-12-30T01:25:39.907Z",
-      "available": true,
-      "granularity": "day",
       "totals": {
         "views": 1,
         "visitors": 1,
@@ -109,14 +38,129 @@
       },
       "series": [
         {
-          "d": "2026-12-25",
+          "t": "2026-12-29T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-29T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-29T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-29T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-29T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-29T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-29T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T03:00:00.000Z",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "t": "2026-12-30T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-30T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
         }
       ],
       "exercises": [
         {
-          "key": 47,
+          "key": 62,
           "n": 1,
           "visitors": 1,
           "home": 1,
@@ -166,7 +210,158 @@
       "campaigns": [],
       "countries": [
         {
+          "key": "GB",
+          "n": 1
+        }
+      ],
+      "cities": [
+        {
+          "key": "London, England",
+          "n": 1
+        }
+      ],
+      "devices": [
+        {
+          "key": "mobile",
+          "n": 1
+        }
+      ],
+      "browsers": [
+        {
+          "key": "Safari",
+          "n": 1
+        }
+      ],
+      "signupsBySource": [],
+      "signupsByEntry": [],
+      "links": [],
+      "shareWays": [],
+      "sharedExercises": [],
+      "instagramFrom": [],
+      "dataCenter": {
+        "views": 0,
+        "visits": 0,
+        "places": []
+      }
+    },
+    "week": {
+      "key": "week",
+      "label": "Last week",
+      "short": "Week",
+      "from": "2026-12-23T16:20:15.290Z",
+      "to": "2026-12-30T16:20:15.290Z",
+      "available": true,
+      "granularity": "day",
+      "totals": {
+        "views": 2,
+        "visitors": 2,
+        "signups": 0,
+        "exercisesSeen": 2,
+        "days": 6,
+        "medianExercisesPerVisit": 1,
+        "medianSecs": null,
+        "another": 0,
+        "picked": 0,
+        "shares": 0,
+        "sharePresses": 0,
+        "instagram": 0
+      },
+      "series": [
+        {
+          "d": "2026-12-25",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-27",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-28",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-29",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-30",
+          "views": 1,
+          "visitors": 1
+        }
+      ],
+      "exercises": [
+        {
+          "key": 47,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": null
+        },
+        {
+          "key": 62,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": null
+        }
+      ],
+      "readDepth": [
+        {
+          "key": "1",
+          "n": 2
+        },
+        {
+          "key": "2",
+          "n": 0
+        },
+        {
+          "key": "3",
+          "n": 0
+        },
+        {
+          "key": "4–5",
+          "n": 0
+        },
+        {
+          "key": "6–10",
+          "n": 0
+        },
+        {
+          "key": "11+",
+          "n": 0
+        }
+      ],
+      "entries": [
+        {
+          "key": "/",
+          "n": 2
+        }
+      ],
+      "moves": [],
+      "sources": [
+        {
+          "key": "direct",
+          "n": 2
+        }
+      ],
+      "referrers": [],
+      "campaigns": [],
+      "countries": [
+        {
           "key": "US",
+          "n": 1
+        },
+        {
+          "key": "GB",
           "n": 1
         }
       ],
@@ -174,17 +369,29 @@
         {
           "key": "Eagle Mountain, Utah",
           "n": 1
+        },
+        {
+          "key": "London, England",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
           "n": 1
+        },
+        {
+          "key": "mobile",
+          "n": 1
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
+          "n": 1
+        },
+        {
+          "key": "Safari",
           "n": 1
         }
       ],
@@ -204,16 +411,16 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-30T01:25:39.907Z",
-      "to": "2026-12-30T01:25:39.907Z",
+      "from": "2026-11-30T16:20:15.290Z",
+      "to": "2026-12-30T16:20:15.290Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 38,
-        "visitors": 36,
+        "views": 39,
+        "visitors": 37,
         "signups": 0,
-        "exercisesSeen": 31,
-        "days": 26,
+        "exercisesSeen": 32,
+        "days": 31,
         "medianExercisesPerVisit": 1,
         "medianSecs": 28,
         "another": 0,
@@ -350,6 +557,31 @@
         },
         {
           "d": "2026-12-25",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-27",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-28",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-29",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-30",
           "views": 1,
           "visitors": 1
         }
@@ -571,12 +803,19 @@
           "visitors": 1,
           "home": 1,
           "secs": null
+        },
+        {
+          "key": 62,
+          "n": 1,
+          "visitors": 1,
+          "home": 1,
+          "secs": null
         }
       ],
       "readDepth": [
         {
           "key": "1",
-          "n": 35
+          "n": 36
         },
         {
           "key": "2",
@@ -602,7 +841,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 14
+          "n": 15
         },
         {
           "key": "/44/",
@@ -658,7 +897,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 32
+          "n": 33
         },
         {
           "key": "internal",
@@ -711,6 +950,10 @@
         },
         {
           "key": "IE",
+          "n": 1
+        },
+        {
+          "key": "GB",
           "n": 1
         }
       ],
@@ -770,6 +1013,10 @@
         {
           "key": "Eagle Mountain, Utah",
           "n": 1
+        },
+        {
+          "key": "London, England",
+          "n": 1
         }
       ],
       "devices": [
@@ -779,7 +1026,7 @@
         },
         {
           "key": "mobile",
-          "n": 2
+          "n": 3
         }
       ],
       "browsers": [
@@ -792,12 +1039,12 @@
           "n": 5
         },
         {
-          "key": "Edge",
+          "key": "Safari",
           "n": 3
         },
         {
-          "key": "Safari",
-          "n": 2
+          "key": "Edge",
+          "n": 3
         }
       ],
       "signupsBySource": [],
@@ -816,16 +1063,16 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-30T01:25:39.907Z",
-      "to": "2026-12-30T01:25:39.907Z",
+      "from": "2025-12-30T16:20:15.290Z",
+      "to": "2026-12-30T16:20:15.290Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 215,
-        "visitors": 151,
+        "views": 216,
+        "visitors": 152,
         "signups": 1,
         "exercisesSeen": 60,
-        "days": 49,
+        "days": 54,
         "medianExercisesPerVisit": 1,
         "medianSecs": 3,
         "another": 32,
@@ -1077,6 +1324,31 @@
         },
         {
           "d": "2026-12-25",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-27",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-28",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-29",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-30",
           "views": 1,
           "visitors": 1
         }
@@ -1433,6 +1705,13 @@
           "secs": null
         },
         {
+          "key": 62,
+          "n": 2,
+          "visitors": 2,
+          "home": 1,
+          "secs": 4
+        },
+        {
           "key": 25,
           "n": 1,
           "visitors": 1,
@@ -1494,19 +1773,12 @@
           "visitors": 1,
           "home": 0,
           "secs": 3
-        },
-        {
-          "key": 62,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 4
         }
       ],
       "readDepth": [
         {
           "key": "1",
-          "n": 146
+          "n": 147
         },
         {
           "key": "2",
@@ -1532,7 +1804,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 40
+          "n": 41
         },
         {
           "key": "/1/",
@@ -1592,7 +1864,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 144
+          "n": 145
         },
         {
           "key": "internal",
@@ -1641,7 +1913,7 @@
         },
         {
           "key": "GB",
-          "n": 5
+          "n": 6
         },
         {
           "key": "BR",
@@ -1738,12 +2010,12 @@
           "n": 5
         },
         {
-          "key": "Ashburn, Virginia",
+          "key": "London, England",
           "n": 4
         },
         {
-          "key": "London, England",
-          "n": 3
+          "key": "Ashburn, Virginia",
+          "n": 4
         },
         {
           "key": "New York City, New York",
@@ -1801,7 +2073,7 @@
         },
         {
           "key": "mobile",
-          "n": 11
+          "n": 12
         },
         {
           "key": "tablet",
@@ -1819,7 +2091,7 @@
         },
         {
           "key": "Safari",
-          "n": 23
+          "n": 24
         },
         {
           "key": "Other",
@@ -1867,15 +2139,15 @@
       "label": "All time",
       "short": "All",
       "from": "2026-11-07T10:46:54.718Z",
-      "to": "2026-12-30T01:25:39.907Z",
+      "to": "2026-12-30T16:20:15.290Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 215,
-        "visitors": 151,
+        "views": 216,
+        "visitors": 152,
         "signups": 1,
         "exercisesSeen": 60,
-        "days": 49,
+        "days": 54,
         "medianExercisesPerVisit": 1,
         "medianSecs": 3,
         "another": 32,
@@ -2127,6 +2399,31 @@
         },
         {
           "d": "2026-12-25",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-27",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-28",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-29",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-30",
           "views": 1,
           "visitors": 1
         }
@@ -2483,6 +2780,13 @@
           "secs": null
         },
         {
+          "key": 62,
+          "n": 2,
+          "visitors": 2,
+          "home": 1,
+          "secs": 4
+        },
+        {
           "key": 25,
           "n": 1,
           "visitors": 1,
@@ -2544,19 +2848,12 @@
           "visitors": 1,
           "home": 0,
           "secs": 3
-        },
-        {
-          "key": 62,
-          "n": 1,
-          "visitors": 1,
-          "home": 0,
-          "secs": 4
         }
       ],
       "readDepth": [
         {
           "key": "1",
-          "n": 146
+          "n": 147
         },
         {
           "key": "2",
@@ -2582,7 +2879,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 40
+          "n": 41
         },
         {
           "key": "/1/",
@@ -2642,7 +2939,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 144
+          "n": 145
         },
         {
           "key": "internal",
@@ -2691,7 +2988,7 @@
         },
         {
           "key": "GB",
-          "n": 5
+          "n": 6
         },
         {
           "key": "BR",
@@ -2788,12 +3085,12 @@
           "n": 5
         },
         {
-          "key": "Ashburn, Virginia",
+          "key": "London, England",
           "n": 4
         },
         {
-          "key": "London, England",
-          "n": 3
+          "key": "Ashburn, Virginia",
+          "n": 4
         },
         {
           "key": "New York City, New York",
@@ -2851,7 +3148,7 @@
         },
         {
           "key": "mobile",
-          "n": 11
+          "n": 12
         },
         {
           "key": "tablet",
@@ -2869,7 +3166,7 @@
         },
         {
           "key": "Safari",
-          "n": 23
+          "n": 24
         },
         {
           "key": "Other",
